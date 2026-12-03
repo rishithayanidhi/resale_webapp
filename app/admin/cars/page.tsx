@@ -662,10 +662,10 @@ function SummaryCard({
           {icon}
         </div>
       </div>
-{/* 
+
       <p className="mt-5 text-base font-semibold text-slate-500">
         {title}
-      </p> */}
+      </p>
 
       <p className="mt-1 text-4xl font-extrabold text-[#023047]">
         {value}
